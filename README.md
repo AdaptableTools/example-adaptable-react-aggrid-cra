@@ -13,8 +13,8 @@ For full information on how to use AdapTable React see the [AdapTable Documentat
 The demo is built using these key packages:
 
 - [React](https://github.com/facebook/react) version 19.0
-- [AdapTable](https://www.adaptabletools.com) version 23
-- [AG Grid](https://www.ag-grid.com) version 35.3
+- [AdapTable](https://www.adaptabletools.com) version 24.1
+- [AG Grid](https://www.ag-grid.com) version 36.3
 - [CRA/CRACO](https://craco.js.org/) version 7.1.0
 
 ## Licences
